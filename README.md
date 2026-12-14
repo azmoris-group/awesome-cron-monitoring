@@ -17,6 +17,7 @@
 - [Cronitor](https://cronitor.io) - Monitoring for cron jobs, background tasks, and heartbeats. 5 monitors free.
 - [Dead Man's Snitch](https://deadmanssnitch.com) - Monitoring for cron jobs and scheduled tasks.
 - [Better Stack](https://betterstack.com) - Uptime monitoring with heartbeats. 1 free heartbeat.
+- [TrustComponent Monitoring](https://docs.trustcomponent.com/monitoring/services/#heartbeat) - Hosted heartbeat checks with a configurable check interval and grace period for scheduled jobs. Heartbeats require a paid plan.
 - [Honeybadger](https://www.honeybadger.io) - Check-ins for cron jobs with exit code and output capture.
 - [Sentry Crons](https://sentry.io/for/cron-monitoring/) - Monitor and fix cron job and scheduled task issues.
 - [Apprise](https://github.com/caronc/apprise) - Push notifications for your cron jobs.
